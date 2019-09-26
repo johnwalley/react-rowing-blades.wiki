@@ -11,3 +11,7 @@ Sources:
 - [Category:SVG rowing blades - Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:SVG_rowing_blades)
 - [Talk:List of rowing blades - Wikipedia](https://en.wikipedia.org/wiki/Talk:List_of_rowing_blades)
 - [User:Aloneinthewild/Rowing blades - Wikimedia Commons](https://commons.wikimedia.org/wiki/User:Aloneinthewild/Rowing_blades)
+
+Using SVG icons:
+
+- https://open.nytimes.com/flexible-icons-with-react-svg-973f310e6382
